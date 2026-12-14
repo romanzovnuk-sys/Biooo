@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers Builds deploys this repo as static files.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "biooo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
